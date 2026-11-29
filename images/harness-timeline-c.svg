@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="100%" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="70.0" y="78.0" font-size="38" fill="#111827" font-weight="500" text-anchor="start">八个节点，九个月</text>
+<text x="70.0" y="116.0" font-size="21" fill="#6b7280" font-weight="400" text-anchor="start">每一级台阶，车都更接近量产一步</text>
+<line x1="110.0" y1="780.0" x2="238.0" y2="780.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="238.0" y1="780.0" x2="238.0" y2="702.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="280.0" y1="702.0" x2="408.0" y2="702.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="408.0" y1="702.0" x2="408.0" y2="624.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="450.0" y1="624.0" x2="578.0" y2="624.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="578.0" y1="624.0" x2="578.0" y2="546.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="620.0" y1="546.0" x2="748.0" y2="546.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="748.0" y1="546.0" x2="748.0" y2="468.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="790.0" y1="468.0" x2="918.0" y2="468.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="918.0" y1="468.0" x2="918.0" y2="390.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="960.0" y1="390.0" x2="1088.0" y2="390.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="1088.0" y1="390.0" x2="1088.0" y2="312.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="1130.0" y1="312.0" x2="1258.0" y2="312.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="1258.0" y1="312.0" x2="1258.0" y2="234.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="1300.0" y1="234.0" x2="1428.0" y2="234.0" stroke="#1d4ed8" stroke-width="5"/>
+<line x1="1428.0" y1="234.0" x2="1428.0" y2="194.0" stroke="#1d4ed8" stroke-width="5"/>
+<circle cx="110.0" cy="780.0" r="11" fill="#ffffff"/>
+<circle cx="110.0" cy="780.0" r="8" fill="#1d4ed8"/>
+<text x="130.0" y="736.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">OTS1</text>
+<text x="130.0" y="762.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">认证样车</text>
+<text x="130.0" y="808.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">送碰撞与公告</text>
+<circle cx="280.0" cy="702.0" r="11" fill="#ffffff"/>
+<circle cx="280.0" cy="702.0" r="8" fill="#1d4ed8"/>
+<text x="300.0" y="658.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">OTS2</text>
+<text x="300.0" y="684.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">本地化装配</text>
+<text x="300.0" y="730.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">本地件上线</text>
+<circle cx="450.0" cy="624.0" r="11" fill="#ffffff"/>
+<circle cx="450.0" cy="624.0" r="8" fill="#1d4ed8"/>
+<text x="470.0" y="580.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">OTS3</text>
+<text x="470.0" y="606.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">本地焊装</text>
+<text x="470.0" y="652.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">白车身就地焊</text>
+<circle cx="620.0" cy="546.0" r="11" fill="#ffffff"/>
+<circle cx="620.0" cy="546.0" r="8" fill="#1d4ed8"/>
+<text x="640.0" y="502.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">PPV</text>
+<text x="640.0" y="528.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">预量产</text>
+<text x="640.0" y="574.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">验产线，不验车</text>
+<circle cx="790.0" cy="468.0" r="11" fill="#ffffff"/>
+<circle cx="790.0" cy="468.0" r="8" fill="#1d4ed8"/>
+<text x="810.0" y="424.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">PP</text>
+<text x="810.0" y="450.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">试生产</text>
+<text x="810.0" y="496.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">小批量跑产能</text>
+<circle cx="960.0" cy="390.0" r="11" fill="#ffffff"/>
+<circle cx="960.0" cy="390.0" r="8" fill="#1d4ed8"/>
+<text x="980.0" y="346.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">P</text>
+<text x="980.0" y="372.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">可售车</text>
+<text x="980.0" y="418.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">开始造能卖的</text>
+<circle cx="1130.0" cy="312.0" r="11" fill="#ffffff"/>
+<circle cx="1130.0" cy="312.0" r="8" fill="#1d4ed8"/>
+<text x="1150.0" y="268.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">BM</text>
+<text x="1150.0" y="294.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">批量验证</text>
+<text x="1150.0" y="340.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">验一致性</text>
+<circle cx="1300.0" cy="234.0" r="11" fill="#ffffff"/>
+<circle cx="1300.0" cy="234.0" r="8" fill="#1d4ed8"/>
+<text x="1320.0" y="190.0" font-size="23" fill="#111827" font-weight="500" text-anchor="start">SOP</text>
+<text x="1320.0" y="216.0" font-size="18" fill="#6b7280" font-weight="400" text-anchor="start">量产</text>
+<text x="1320.0" y="262.0" font-size="16" fill="#9ca3af" font-weight="400" text-anchor="start">正式下线</text>
+<line x1="110.0" y1="842.0" x2="1468.0" y2="842.0" stroke="#cbd5e1" stroke-width="2"/>
+<path d="M1478 842 L1462 835 L1462 849 Z" fill="#cbd5e1"/>
+<text x="110.0" y="872.0" font-size="18" fill="#9ca3af" font-weight="400" text-anchor="start">时间</text>
+<text x="604.0" y="702.0" font-size="17" fill="#d97706" font-weight="500" text-anchor="start">B05 跳过 OTS3</text>
+<text x="604.0" y="726.0" font-size="15" fill="#d97706" font-weight="400" text-anchor="start">本地焊装验证并入 OTS2</text>
+</svg>

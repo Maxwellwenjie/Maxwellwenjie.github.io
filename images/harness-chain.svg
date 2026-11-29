@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" width="100%" font-family="'Microsoft YaHei','PingFang SC','Hiragino Sans GB','Noto Sans CJK SC',sans-serif">
+<rect width="1600" height="760" fill="#ffffff"/>
+<text x="70.0" y="78.0" font-size="38" fill="#111827" font-weight="500" text-anchor="start">一根线束的物理旅程</text>
+<text x="70.0" y="116.0" font-size="21" fill="#6b7280" font-weight="400" text-anchor="start">从突尼斯工厂到萨拉戈萨总装线，中间要换一次箱子</text>
+<rect x="62.0" y="200.0" width="220.0" height="262.0" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="84.0" y="236.0" font-size="17" fill="#2563eb" font-weight="500" text-anchor="start">生产</text>
+<text x="84.0" y="274.0" font-size="21" fill="#111827" font-weight="500" text-anchor="start">Mateur 工厂</text>
+<line x1="84.0" y1="296.0" x2="260.0" y2="296.0" stroke="#bfdbfe" stroke-width="1"/>
+<text x="84.0" y="334.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">突尼斯 · 线束成型</text>
+<text x="84.0" y="368.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">装一次性纸箱</text>
+<line x1="288.0" y1="331.0" x2="310.0" y2="331.0" stroke="#94a3b8" stroke-width="3"/>
+<path d="M316 331.0 L304 324.0 L304 338.0 Z" fill="#94a3b8"/>
+<rect x="322.0" y="200.0" width="220.0" height="262.0" rx="14" fill="#fafafb" stroke="#e5e7eb" stroke-width="2"/>
+<text x="344.0" y="236.0" font-size="17" fill="#6b7280" font-weight="500" text-anchor="start">陆运</text>
+<text x="344.0" y="274.0" font-size="21" fill="#111827" font-weight="500" text-anchor="start">Radès 港</text>
+<line x1="344.0" y1="296.0" x2="520.0" y2="296.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="344.0" y="334.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">卡车约 1 天</text>
+<text x="344.0" y="368.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">港口堆存待船</text>
+<line x1="548.0" y1="331.0" x2="570.0" y2="331.0" stroke="#94a3b8" stroke-width="3"/>
+<path d="M576 331.0 L564 324.0 L564 338.0 Z" fill="#94a3b8"/>
+<rect x="582.0" y="200.0" width="220.0" height="262.0" rx="14" fill="#fafafb" stroke="#e5e7eb" stroke-width="2"/>
+<text x="604.0" y="236.0" font-size="17" fill="#6b7280" font-weight="500" text-anchor="start">海运</text>
+<text x="604.0" y="274.0" font-size="21" fill="#111827" font-weight="500" text-anchor="start">地中海</text>
+<line x1="604.0" y1="296.0" x2="780.0" y2="296.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="604.0" y="334.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">海运 4–6 天</text>
+<text x="604.0" y="368.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">1150–2080 km</text>
+<line x1="808.0" y1="331.0" x2="830.0" y2="331.0" stroke="#94a3b8" stroke-width="3"/>
+<path d="M836 331.0 L824 324.0 L824 338.0 Z" fill="#94a3b8"/>
+<rect x="842.0" y="200.0" width="220.0" height="262.0" rx="14" fill="#fafafb" stroke="#e5e7eb" stroke-width="2"/>
+<text x="864.0" y="236.0" font-size="17" fill="#6b7280" font-weight="500" text-anchor="start">清关</text>
+<text x="864.0" y="274.0" font-size="21" fill="#111827" font-weight="500" text-anchor="start">欧洲港口</text>
+<line x1="864.0" y1="296.0" x2="1040.0" y2="296.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="864.0" y="334.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">马赛 / 热那亚 / 巴塞</text>
+<text x="864.0" y="368.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">T1 转关 1–2 天</text>
+<line x1="1068.0" y1="331.0" x2="1090.0" y2="331.0" stroke="#94a3b8" stroke-width="3"/>
+<path d="M1096 331.0 L1084 324.0 L1084 338.0 Z" fill="#94a3b8"/>
+<rect x="1102.0" y="200.0" width="220.0" height="262.0" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="1124.0" y="236.0" font-size="17" fill="#2563eb" font-weight="500" text-anchor="start">换箱</text>
+<text x="1124.0" y="274.0" font-size="21" fill="#111827" font-weight="500" text-anchor="start">COLBUS 仓</text>
+<line x1="1124.0" y1="296.0" x2="1300.0" y2="296.0" stroke="#bfdbfe" stroke-width="1"/>
+<text x="1124.0" y="334.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">萨拉戈萨 · 换塑料箱</text>
+<text x="1124.0" y="368.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">存 7 天用量</text>
+<line x1="1328.0" y1="331.0" x2="1350.0" y2="331.0" stroke="#94a3b8" stroke-width="3"/>
+<path d="M1356 331.0 L1344 324.0 L1344 338.0 Z" fill="#94a3b8"/>
+<rect x="1362.0" y="200.0" width="220.0" height="262.0" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="1384.0" y="236.0" font-size="17" fill="#2563eb" font-weight="500" text-anchor="start">上线</text>
+<text x="1384.0" y="274.0" font-size="21" fill="#111827" font-weight="500" text-anchor="start">Stellantis</text>
+<line x1="1384.0" y1="296.0" x2="1560.0" y2="296.0" stroke="#bfdbfe" stroke-width="1"/>
+<text x="1384.0" y="334.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">总装 + 4 家 Tier1</text>
+<text x="1384.0" y="368.0" font-size="17" fill="#6b7280" font-weight="400" text-anchor="start">非 JIT · 每周 1–2 车</text>
+<rect x="62.0" y="528.0" width="1476.0" height="118.0" rx="12" fill="#f8fafc" stroke="#e5e7eb" stroke-width="2"/>
+<text x="94.0" y="568.0" font-size="22" fill="#111827" font-weight="500" text-anchor="start">从下达订单到上线，大约 12 天</text>
+<text x="94.0" y="606.0" font-size="19" fill="#6b7280" font-weight="400" text-anchor="start">5 天提货提前期  +  4–6 天在途  +  1–2 天清关  →  仓库里再压 7 天安全库存</text>
+<text x="62.0" y="700.0" font-size="19" fill="#d97706" font-weight="400" text-anchor="start">缓冲很薄：一次船期延误叠一次卡关，就会顶到产线。</text>
+</svg>
