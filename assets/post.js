@@ -90,7 +90,7 @@
         }
       }
 
-      document.title = title + ' — Wenjie Liu';
+      document.title = title + ' — Maxwell';
       $title.textContent = title;
 
       var metaBits = [];
