@@ -13,6 +13,20 @@
     ]
   },
   {
+    "file": "摄像头黑屏失效分析.md",
+    "title": "车门一开，摄像头就黑了",
+    "date": "2026-11-29",
+    "summary": "一辆车开门上电后摄像头黑屏，追到源头竟是一颗 5V 电源芯片的上电顺序：monitor 电源抢先建立，把 VCC 预偏置到约 0.4V，内部 trim 读错，输出过压。",
+    "tags": [
+      "FAE",
+      "Failure Analysis",
+      "Power Sequence",
+      "OVP",
+      "Camera",
+      "Debug"
+    ]
+  },
+  {
     "file": "zaragoza-cf2-cw-process.md",
     "title": "一张图看懂萨拉戈萨产线的升级接力",
     "date": "2026-11-29",
