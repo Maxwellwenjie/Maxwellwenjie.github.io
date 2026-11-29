@@ -156,7 +156,7 @@ oem_a B oem_b 8295
 ### 进不来需要进安卓绑定一下
 
 la  
-am start com.leapmotor.phone/com.leapmotor.phone.activity.BackEndActivity
+am start com.<oem>.phone/com.<oem>.phone.activity.BackEndActivity
 
 ### 挂载网络小板
 
@@ -285,7 +285,7 @@ adb pull /vendor/etc/lp_recent_task_black_list.xml
 
 #### 拉取预置名单
 
-![alt text](https://ae-wiki.leapmotor.com/zh/%E5%B5%8C%E5%85%A5%E5%BC%8FHMI%E7%BB%84/%E6%95%99%E7%A8%8B/image.png)  
+（原内网 wiki 截图，已移除）
 adb push lp_recent_task_black_list.xml /vendor/etc/
 
 #### 然后名单放回去
@@ -326,6 +326,6 @@ system_a B system_b 8295
 修改oem分区（例如/opt/usr/） : mount -o remount,rw /dev/disk/oem_a /opt/usr/  
 修改启动脚本（例如/mnt/scripts） mount -o remount,rw /dev/disk/system_a /mnt
 
-### [¶](https://ae-wiki.leapmotor.com/zh/%E5%B5%8C%E5%85%A5%E5%BC%8FHMI%E7%BB%84/%E6%95%99%E7%A8%8B/Qnx%E5%B9%B3%E5%8F%B0%E8%B0%83%E8%AF%95%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4#lphmi%E5%91%BD%E4%BB%A4%E5%8F%82%E6%95%B0-11104%E4%B8%BA%E4%BF%A1%E5%8F%B7id)lpHmi命令参数 11104为信号ID
+### lpHmi 命令参数（11104 为信号 ID）
 
 ./dcc -m lpHmi -c cansignal -s 11104

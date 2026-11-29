@@ -16,7 +16,7 @@ ufsparam是一个用以检测ufs设备健康状态的二进制工具，可以在
 - 读取描述符、标志和属性；
 - 使用UFS-BSG Linux驱动程序发送UPIU事务，目前，仅提供查询请求UPIU；
 
-**ufsparm工具下载**：[ufsparm.zip](https://ae-wiki.leapmotor.com/%E5%B5%8C%E5%85%A5%E5%BC%8Fbsp%E7%BB%84/ufsparm.zip)
+**ufsparm 工具**：从内部 BSP 组获取（原内网下载链接已移除）
 
 **注**：解压后，**7.0文件夹**对应的是8155平台，**7.1文件夹**对应的8295平台；  
 **arm架构下选择**：ufsparm_arm_64bit, **x86架构选择** : ufsparm
