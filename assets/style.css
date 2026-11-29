@@ -440,11 +440,34 @@ body{
     margin-left:-160px;
 }
 
+/* The source chart is 1280px wide with small labels. On narrow screens,
+   scrolling beats shrinking: the original lettering stays legible. */
+.article .figure-scroll{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    margin-left:-160px;
+    padding:0 160px 12px 0;
+}
+
+.article .figure-scroll::-webkit-scrollbar{
+    height:8px;
+}
+
+.article .figure-scroll::-webkit-scrollbar-thumb{
+    background:#cbd5e1;
+    border-radius:4px;
+}
+
 @media (max-width:1119px){
 
+    .article .figure-scroll{
+        margin-left:0;
+        padding:0 0 12px;
+    }
+
     .article img.figure-wide{
-        width:100%;
-        max-width:100%;
+        width:1280px;
+        max-width:none;
         margin-left:0;
     }
 
