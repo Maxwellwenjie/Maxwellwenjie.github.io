@@ -1,5 +1,19 @@
 [
   {
+    "file": "zaragoza-cf2-cw-process.md",
+    "title": "一张图看懂萨拉戈萨产线的升级接力",
+    "date": "2026-11-29",
+    "summary": "CF2 与 CW 两条产线如何接力完成 Wi-Fi 下载、并行 FCT、升级包分发、预升级检测与 ECU 升级？原图保留，逐段拆解关键路径。",
+    "tags": [
+      "萨拉戈萨",
+      "产线工艺",
+      "OTA",
+      "FCT",
+      "ECU升级",
+      "CF2/CW"
+    ]
+  },
+  {
     "file": "harness-journey.md",
     "title": "一根线束的物理旅程",
     "date": "2026-11-29",
