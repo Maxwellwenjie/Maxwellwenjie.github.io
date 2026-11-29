@@ -446,7 +446,14 @@ body{
     overflow-x:auto;
     -webkit-overflow-scrolling:touch;
     margin-left:-160px;
-    padding:0 160px 12px 0;
+    width:1040px;
+    padding-bottom:12px;
+}
+
+/* The negative margin belongs to the wrapper, not to the image inside
+   it — applying both would clip the left edge of the source figure. */
+.article .figure-scroll img.figure-wide{
+    margin-left:0;
 }
 
 .article .figure-scroll::-webkit-scrollbar{
@@ -462,10 +469,10 @@ body{
 
     .article .figure-scroll{
         margin-left:0;
-        padding:0 0 12px;
+        width:100%;
     }
 
-    .article img.figure-wide{
+    .article .figure-scroll img.figure-wide{
         width:1280px;
         max-width:none;
         margin-left:0;
