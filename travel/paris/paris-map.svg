@@ -129,16 +129,16 @@
 <text x="580.5" y="516.0" font-size="13.5" fill="#6b7280">先贤祠</text>
 <rect x="0" y="565.2" width="920" height="252" fill="#f7f5f0"/>
 <line x1="0" y1="565.2" x2="920" y2="565.2" stroke="#e5e0d6" stroke-width="1"/>
-<text x="30" y="599.2" font-size="21" font-weight="600" fill="#2c2c2a">巴黎 · 三日路线标注</text>
+<text x="30" y="599.2" font-size="21" font-weight="600" fill="#2c2c2a">Paris · 三日路线标注</text>
 <text x="30" y="622.2" font-size="13.5" fill="#6b6a64">底图为矢量街道图，点位按实际经纬度投影；虚线为步行方向示意，不替代导航</text>
 <line x1="28" y1="651.2" x2="58" y2="651.2" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="9 7"/>
-<text x="66" y="656.2" font-size="14" fill="#374151">A · 左岸到岛</text>
-<line x1="183.36" y1="651.2" x2="213.36" y2="651.2" stroke="#b45309" stroke-width="3" stroke-dasharray="9 7"/>
-<text x="221.36" y="656.2" font-size="14" fill="#374151">B · 右岸轴线</text>
-<line x1="338.72" y1="651.2" x2="368.72" y2="651.2" stroke="#15803d" stroke-width="3" stroke-dasharray="9 7"/>
-<text x="376.72" y="656.2" font-size="14" fill="#374151">C · 北城</text>
-<line x1="466.08" y1="651.2" x2="496.08" y2="651.2" stroke="#6d28d9" stroke-width="3" stroke-dasharray="9 7"/>
-<text x="504.08" y="656.2" font-size="14" fill="#374151">加时赛</text>
+<text x="66" y="656.2" font-size="14" fill="#374151">A · Rive Gauche 到岛</text>
+<line x1="232" y1="651.2" x2="262" y2="651.2" stroke="#b45309" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="270" y="656.2" font-size="14" fill="#374151">B · Rive Droite 轴线</text>
+<line x1="425" y1="651.2" x2="455" y2="651.2" stroke="#15803d" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="463" y="656.2" font-size="14" fill="#374151">C · 北城</text>
+<line x1="531" y1="651.2" x2="561" y2="651.2" stroke="#6d28d9" stroke-width="3" stroke-dasharray="9 7"/>
+<text x="569" y="656.2" font-size="14" fill="#374151">加时赛</text>
 <circle cx="38" cy="680.7" r="8" fill="#1d4ed8"/>
 <text x="38" y="681.2" text-anchor="middle" dominant-baseline="central" font-size="9" font-weight="600" fill="#fff">1</text>
 <text x="53" y="685.2" font-size="13" fill="#374151">Trocadéro</text>
