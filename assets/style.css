@@ -465,16 +465,25 @@ body{
     border-radius:4px;
 }
 
+/* Below the width where the 1040px figure can sit inside the column
+   without spilling, drop the overhang and let the map scale down with
+   the viewport instead of forcing a fixed pixel width. Forcing a width
+   here (the old 1280px) made every map wider than a phone screen, so
+   the article had to be panned sideways to read it. Scaling keeps the
+   whole route visible, which is what the Paris page already did by
+   using a plain Markdown image. */
 @media (max-width:1119px){
 
     .article .figure-scroll{
         margin-left:0;
         width:100%;
+        padding-bottom:0;
     }
 
     .article .figure-scroll img.figure-wide{
-        width:1280px;
-        max-width:none;
+        width:100%;
+        max-width:100%;
+        height:auto;
         margin-left:0;
     }
 
