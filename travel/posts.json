@@ -1,5 +1,18 @@
 [
   {
+    "file": "wien-guide.md",
+    "title": "Wien（维也纳）· 三天，从环城大道走到多瑙运河",
+    "date": "2026-12-02",
+    "summary": "三条路线把 Wien 压成 Ring 与 Hofburg、Museumsquartier 与环城西侧、多瑙运河东侧三块，三十个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。",
+    "tags": [
+      "旅行",
+      "Austria",
+      "Wien",
+      "路线",
+      "博物馆"
+    ]
+  },
+  {
     "file": "sevilla-guide.md",
     "title": "Sevilla（塞维利亚）· 三天，从主教座堂走到特里亚纳",
     "date": "2026-12-02",
@@ -13,16 +26,29 @@
     ]
   },
   {
-    "file": "berlin-guide.md",
-    "title": "Berlin（柏林）· 三天，从勃兰登堡门走到东边画廊",
+    "file": "salamanca-guide.md",
+    "title": "Salamanca（萨拉曼卡）· 三天，从贝壳之家走到罗马桥",
     "date": "2026-12-02",
-    "summary": "三条路线把 Berlin 压成 Mitte 与菩提树下大街、Museumsinsel 与 Alexanderplatz、Kreuzberg 与东边画廊三块，二十七个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。",
+    "summary": "三条路线把 Salamanca 压成 Plaza Mayor 与老城（主广场与老城）、Universidad 与主教座堂（大学与两座主教座堂）、San Esteban 与东城（圣埃斯特班与东城）三块，二十一个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价。",
+    "tags": [
+      "旅行",
+      "Spain",
+      "Salamanca",
+      "路线",
+      "博物馆"
+    ]
+  },
+  {
+    "file": "goettingen-guide.md",
+    "title": "Göttingen（哥廷根）· 两天半，从鹅女喷泉走到老天文台",
+    "date": "2026-12-02",
+    "summary": "三条路线把 Göttingen 压成 Marktplatz 与 Altstadt、Universität 与 Nordstadt、Wall 与天文台三块，二十二个点按步行顺序排好，再加五个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与开放时间。",
     "tags": [
       "旅行",
       "Germany",
-      "Berlin",
+      "Göttingen",
       "路线",
-      "博物馆"
+      "大学城"
     ]
   },
   {
@@ -39,29 +65,16 @@
     ]
   },
   {
-    "file": "wien-guide.md",
-    "title": "Wien（维也纳）· 三天，从环城大道走到多瑙运河",
+    "file": "berlin-guide.md",
+    "title": "Berlin（柏林）· 三天，从勃兰登堡门走到东边画廊",
     "date": "2026-12-02",
-    "summary": "三条路线把 Wien 压成 Ring 与 Hofburg、Museumsquartier 与环城西侧、多瑙运河东侧三块，三十个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。",
-    "tags": [
-      "旅行",
-      "Austria",
-      "Wien",
-      "路线",
-      "博物馆"
-    ]
-  },
-  {
-    "file": "goettingen-guide.md",
-    "title": "Göttingen（哥廷根）· 两天半，从鹅女喷泉走到老天文台",
-    "date": "2026-12-02",
-    "summary": "三条路线把 Göttingen 压成 Marktplatz 与 Altstadt、Universität 与 Nordstadt、Wall 与天文台三块，二十二个点按步行顺序排好，再加五个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与开放时间。",
+    "summary": "三条路线把 Berlin 压成 Mitte 与菩提树下大街、Museumsinsel 与 Alexanderplatz、Kreuzberg 与东边画廊三块，二十七个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。",
     "tags": [
       "旅行",
       "Germany",
-      "Göttingen",
+      "Berlin",
       "路线",
-      "大学城"
+      "博物馆"
     ]
   },
   {
