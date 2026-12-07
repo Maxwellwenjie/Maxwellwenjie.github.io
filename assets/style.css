@@ -456,6 +456,44 @@ body{
     padding-left:12px;
 }
 
+/* A photo log: mixed portrait and landscape frames in a two-column flow.
+   CSS columns keeps the vertical rhythm without leaving the holes that a
+   grid would, because the frames have different aspect ratios. */
+.article .photo-log{
+    columns:2;
+    column-gap:18px;
+    margin:30px 0 8px;
+}
+
+.article .photo-log figure{
+    break-inside:avoid;
+    -webkit-column-break-inside:avoid;
+    page-break-inside:avoid;
+    margin:0 0 20px;
+}
+
+.article .photo-log img{
+    display:block;
+    width:100%;
+    height:auto;
+    margin:0;
+    border-radius:8px;
+    box-shadow:0 2px 10px rgba(0,0,0,.07);
+}
+
+.article .photo-log figcaption{
+    margin-top:7px;
+    font-size:12.5px;
+    line-height:1.6;
+    color:#6b7280;
+}
+
+@media (max-width:700px){
+    .article .photo-log{
+        columns:1;
+    }
+}
+
 /* Full-width figures. The image itself is never touched: it is only
    allowed to break out of the 720px text column so the original labels
    stay readable. Same 160px overhang as the mermaid diagrams. */
