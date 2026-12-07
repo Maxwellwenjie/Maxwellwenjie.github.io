@@ -431,6 +431,31 @@ body{
     box-shadow:0 4px 16px rgba(0,0,0,.08);
 }
 
+/* Single photograph with a caption. The image stays inside the text
+   column — these are single frames, not charts with small labels, so
+   they do not need the 1040px overhang that .figure-wide exists for. */
+.article figure.photo{
+    margin:30px 0 34px;
+    padding:0;
+}
+
+.article figure.photo img{
+    display:block;
+    width:100%;
+    margin:0;
+    border-radius:10px;
+    box-shadow:0 4px 16px rgba(0,0,0,.08);
+}
+
+.article figure.photo figcaption{
+    margin-top:11px;
+    font-size:13px;
+    line-height:1.65;
+    color:#6b7280;
+    border-left:2px solid #e5e7eb;
+    padding-left:12px;
+}
+
 /* Full-width figures. The image itself is never touched: it is only
    allowed to break out of the 720px text column so the original labels
    stay readable. Same 160px overhang as the mermaid diagrams. */
