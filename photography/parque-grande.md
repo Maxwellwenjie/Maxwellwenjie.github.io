@@ -1,15 +1,15 @@
 ---
 title: Parque Grande, Three Days
 date: 2026-12-08
-summary: Twenty-five frames from three days in Zaragoza — one plate of tacos, two nights of Christmas lights, and one afternoon in the park.
+summary: Twenty-five frames from three days in Zaragoza — one plate of tacos, one night of Christmas lights, and an afternoon in the park.
 tags: Zaragoza, Parque Grande, Christmas, Log
 ---
 
 Twenty-five frames from three days in Zaragoza: one plate of tacos on the 6th,
-two hours of Christmas lights on the 7th, and one afternoon in the Parque Grande
-on the 8th. The park is the last third of it and the reason for the title. The two
-nights before are the city doing its Christmas, which happens once a year and was
-not going to wait for better light.
+twenty minutes of Christmas lights on the 7th, and an hour and a half in the
+Parque Grande on the 8th. Most of the set is the park, which is where the title
+comes from. The two days before are the city doing its Christmas, which happens
+once a year and was not going to wait for better light.
 
 I went out on the 7th to look at the lights and came back with six photographs of
 other people's nativity scenes. That was not the plan. The belén on the Plaza del
@@ -43,7 +43,7 @@ only argument a log has to make.
   <figcaption>6 December, 15:07. Two tacos, one plate, and a menu doing the work of a tablecloth. The pickled onion is the only cool thing in the frame.</figcaption>
 </figure>
 
-## Two nights
+## The night
 
 <div class="photo-log">
 <figure>
@@ -58,7 +58,7 @@ only argument a log has to make.
        srcset="/photography/parque-grande/img-0542-900.jpg 900w, /photography/parque-grande/img-0542-1600.jpg 1600w"
        sizes="(max-width:700px) 100vw, 370px" width="1600" height="1200"
        loading="lazy" alt="A Christmas market at night under a canopy of warm white bulbs, wooden huts on both sides and a crowd in winter coats.">
-  <figcaption>20:37. Forty metres west, the market: a ceiling of bulbs, wooden huts, and a few hundred people walking under it without looking up.</figcaption>
+  <figcaption>20:37. A hundred and seventy metres west, the market: a ceiling of bulbs, wooden huts, and a few hundred people walking under it without looking up.</figcaption>
 </figure>
 <figure>
   <img src="/photography/parque-grande/img-0543-900.jpg"
@@ -94,7 +94,7 @@ nothing in between to say which one is the subject.
        srcset="/photography/parque-grande/img-0546-900.jpg 900w, /photography/parque-grande/img-0546-1600.jpg 1600w"
        sizes="(max-width:700px) 100vw, 370px" width="1200" height="1600"
        loading="lazy" alt="A large stone relief of figures and drapery floodlit lavender on the wall of a baroque building, a column at the right and black sky above.">
-  <figcaption>20:49. A stone relief four storeys tall, floodlit lavender. Whatever it commemorates, the lighting has decided it is theatre.</figcaption>
+  <figcaption>20:49. A stone relief the height of a house, floodlit lavender. Whatever it commemorates, the lighting has decided it is theatre.</figcaption>
 </figure>
 <figure>
   <img src="/photography/parque-grande/img-0547-900.jpg"
@@ -253,11 +253,12 @@ doing the trick it did in October.
 Nothing here was cropped or graded. The only work was converting from HEIC to JPEG,
 converting the colour from Display P3 to sRGB so the floodlit stone stays lavender
 instead of going grey, and removing the metadata — the originals carried the
-coordinates of every frame, including the two taken off a bridge at nine at night.
+coordinates of every frame, including the one taken off a bridge at nine at night.
 
 The two halves of the set were shot under conditions that normally ruin a phone,
-in opposite directions. The night frames sit between ISO 250 and ISO 1250 at a
-tenth of a second or slower, handheld; they survive because the lights are the
-subject and the shadows are allowed to be black. The park frames are ISO 40 to 100
-at a six-hundredth and up, with a sun low enough that half of them are a study in
-shadow whether I wanted one or not.
+in opposite directions. The night frames sit between ISO 250 and ISO 1250, most of
+them at a twenty-fifth or a fiftieth of a second, handheld; they survive because
+the lights are the subject and the shadows are allowed to be black. The bridge
+needed a ninth. The park frames are ISO 40 to 100 at a six-hundredth and up, with
+a sun low enough that half of them are a study in shadow whether I wanted one or
+not.
