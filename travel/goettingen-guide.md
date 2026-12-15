@@ -1,5 +1,5 @@
 ---
-title: Göttingen（哥廷根）· 两天半，从鹅女喷泉走到老天文台
+title: 哥廷根是用尺子画出来的
 date: 2026-12-02
 summary: 三条路线把 Göttingen 压成 Marktplatz 与 Altstadt、Universität 与 Nordstadt、Wall 与天文台三块，二十二个点按步行顺序排好，再加五个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与开放时间。
 tags: 旅行, Germany, Göttingen, 路线, 大学城

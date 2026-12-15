@@ -1,5 +1,5 @@
 ---
-title: Madrid（马德里）· 一日到三日，26 个点的步行地图
+title: 马德里很小，一条对角线就走完
 date: 2026-11-30
 summary: 一张标了 26 个点的 Madrid 地图，按「Palacio Real（马德里王宫）与老城 / Paseo del Arte（艺术大道） / 吃与买」压成三条步行路线。每个点写清楚值不值得进去、多少钱、什么时候免费。
 tags: 旅行, Spain, Madrid, 路线, 博物馆

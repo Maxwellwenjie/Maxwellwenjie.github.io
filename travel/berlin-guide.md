@@ -1,5 +1,5 @@
 ---
-title: Berlin（柏林）· 三天，从勃兰登堡门走到东边画廊
+title: 柏林：用拆掉的东西建起来的城市
 date: 2026-12-02
 summary: 三条路线把 Berlin 压成 Mitte 与菩提树下大街、Museumsinsel 与 Alexanderplatz、Kreuzberg 与东边画廊三块，二十七个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。
 tags: 旅行, Germany, Berlin, 路线, 博物馆

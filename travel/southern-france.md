@@ -1,5 +1,5 @@
 ---
-title: Southern France by Road
+title: Marseille Before Eight, Gordes at Seven
 date: 2026-11-15
 summary: A long weekend between Marseille and the Luberon, with the stops that actually mattered.
 tags: France, Road Trip

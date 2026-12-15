@@ -1,5 +1,5 @@
 ---
-title: Firenze（佛罗伦萨）· 三天，从大教堂走到米开朗基罗广场
+title: 跨过阿诺河，佛罗伦萨换了一副面孔
 date: 2026-12-02
 summary: 三条路线把 Firenze 压成 Duomo 与 Signoria、San Lorenzo 与 Santa Croce、Oltrarno 与 Belvedere 三块，三十个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。
 tags: 旅行, Italy, Firenze, 路线, 博物馆

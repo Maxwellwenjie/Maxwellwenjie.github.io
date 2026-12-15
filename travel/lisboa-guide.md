@@ -1,5 +1,5 @@
 ---
-title: Lisboa（里斯本）· 三天，从商业广场走到贝伦塔
+title: 里斯本有两个身体，中间没有过渡
 date: 2026-12-06
 summary: 三条路线把 Lisboa 压成 Baixa 与 Alfama（下城与阿尔法玛）、Chiado 与 Bairro Alto（希亚多与上城）、Belém 与西郊（贝伦）三块，二十八个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图（贝伦单独做插图），和一份 2026 年冬天的实际票价。
 tags: 旅行, Portugal, Lisboa, 路线, 博物馆

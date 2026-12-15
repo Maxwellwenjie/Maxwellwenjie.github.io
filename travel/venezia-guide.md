@@ -1,5 +1,5 @@
 ---
-title: Venezia（威尼斯）· 三天，把潟湖走成一圈
+title: 威尼斯没有一条直路
 date: 2026-11-30
 summary: 三条路线把 Venezia 压成 San Marco（圣马可）、Rialto 与 Cannaregio（里亚托与卡纳雷吉欧）、Dorsoduro 与 San Polo（多尔索杜罗与圣保罗）三块，二十三个点按步行顺序排好，再加十个加时赛地点。附一张标好的矢量图，主图之外单开一幅潟湖外岛，和一份 2026 年冬天的实际票价。
 tags: 旅行, Italy, Venezia, 路线, 博物馆

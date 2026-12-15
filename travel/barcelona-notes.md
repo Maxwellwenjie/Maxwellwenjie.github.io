@@ -1,5 +1,5 @@
 ---
-title: Barcelona Notes
+title: Barcelona, Before Nine
 date: 2026-10-05
 summary: Three days, a camera, and a few streets that are better before 9 a.m.
 tags: Spain, City

@@ -1,5 +1,5 @@
 ---
-title: Paris（巴黎）· 三天走完 Seine（塞纳河）的两个弯
+title: 塞纳河拐了两个弯，巴黎长成三块
 date: 2026-11-30
 summary: 三条路线把 Paris 切成 Rive Gauche（左岸）、Rive Droite（右岸）和北城，十六个点按步行顺序排好。附一张在矢量街道图上标好的地图，和一份 2026 年冬天的实际票价。
 tags: 旅行, France, Paris, 路线, 博物馆

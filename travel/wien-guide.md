@@ -1,5 +1,5 @@
 ---
-title: Wien（维也纳）· 三天，从环城大道走到多瑙运河
+title: 维也纳：外圈是国家，内圈是市民
 date: 2026-12-02
 summary: 三条路线把 Wien 压成 Ring 与 Hofburg、Museumsquartier 与环城西侧、多瑙运河东侧三块，三十个点按步行顺序排好，再加六个加时赛地点。附一张标好的矢量图，和一份 2026 年冬天的实际票价与预约规则。
 tags: 旅行, Austria, Wien, 路线, 博物馆

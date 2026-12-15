@@ -1,5 +1,5 @@
 ---
-title: Roma（罗马）· 三天，把两千年的地层走一遍
+title: 每走两百米，罗马就换一个世纪
 date: 2026-11-30
 summary: 三条路线把 Roma 压成 Foro Romano（古罗马广场）、Centro Storico（老城）和 Vaticano（梵蒂冈）三块，二十三个点按步行顺序排好。附一张标好的矢量街道图，和一份 2026 年冬天的实际票价。
 tags: 旅行, Italy, Roma, 路线, 博物馆

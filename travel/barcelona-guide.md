@@ -1,5 +1,5 @@
 ---
-title: Barcelona（巴塞罗那）· 三天，三条线
+title: 巴塞罗那：先做减法，再去排队
 date: 2026-11-29
 summary: 25 个点位标在同一张图上，压成三条走法：Ciutat Vella（旧城区）到海岸、高迪的一天、Montjuïc（蒙特惠奇）半日。附 2026 年的门票价、预约窗口，和几个最容易白跑的地方。
 tags: 旅行, Spain, Barcelona, 高迪, 路线
