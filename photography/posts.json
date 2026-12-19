@@ -1,5 +1,44 @@
 [
   {
+    "file": "zaragoza-lit.md",
+    "title": "Zaragoza, Lit",
+    "date": "2026-12-19",
+    "summary": "Twelve frames from four evenings and a noon in Zaragoza — a bronze Caesar, a street tree, a showroom belén, and two acts on a museum step.",
+    "tags": [
+      "Zaragoza",
+      "Christmas",
+      "Street",
+      "Low Light",
+      "Log"
+    ]
+  },
+  {
+    "file": "paraninfo-wall-by-wall.md",
+    "title": "Paraninfo, Wall by Wall",
+    "date": "2026-12-19",
+    "summary": "Twenty-eight frames from the Museo de Ciencias Naturales in the Paraninfo — an anatomy room, a tree of life, and 500 million years of rock.",
+    "tags": [
+      "Zaragoza",
+      "Paraninfo",
+      "Natural History",
+      "Fossils",
+      "Log"
+    ]
+  },
+  {
+    "file": "paraninfo-drawer-by-drawer.md",
+    "title": "Paraninfo, Drawer by Drawer",
+    "date": "2026-12-19",
+    "summary": "Thirty-five frames from the rest of the museum — insect drawers, a cabinet of birds, a narwhal tusk, and a fossil that climbed a mountain.",
+    "tags": [
+      "Zaragoza",
+      "Paraninfo",
+      "Natural History",
+      "Insects",
+      "Log"
+    ]
+  },
+  {
     "file": "pablo-serrano.md",
     "title": "Pablo Serrano, Twenty-Six Minutes",
     "date": "2026-12-13",
