@@ -1,46 +1,92 @@
 ---
-title: Christmas, Faces Left Out
+title: Christmas, Faces and All
 date: 2026-12-25
-summary: Twenty-one frames from two days in Zaragoza — a Nochebuena table with no faces in it, and a life-size belén at the foot of the Pilar.
+summary: Thirty-three frames from three days in Zaragoza — a balcony in the low afternoon sun, a Nochebuena table, a toddler on a side table, and a life-size belén at the foot of the Pilar.
 tags: Zaragoza, Christmas, Nochebuena, Belén, Pilar, Log
 ---
 
-Twenty-one frames from two days in Zaragoza. The first is the 24th: a café table
-at twenty to five in the afternoon, then Nochebuena at my girlfriend's family's
-flat from twenty past eight in the evening until three minutes past midnight,
-when a present with my name on it was held up in front of the tree. The second
-is the 25th: midday on the Plaza del Pilar, in front of the basilica, walking
-through the life-size belén the city builds there every December.
+Thirty-three frames from three days in Zaragoza. The first is the 23rd: a
+balcony several floors up, at half past four in the afternoon, with the low sun
+on the brick and a red bus in the street below. The second is the 24th: a café
+table at twenty to five, then Nochebuena at my girlfriend's family's flat from
+twenty past eight in the evening until three minutes past midnight, when a
+present with my name on it was held up in front of the tree. The third is the
+25th: midday on the Plaza del Pilar, in front of the basilica, walking through
+the life-size belén the city builds there every December, and then inside.
 
-This piece has a rule that the others do not: no faces. Not the family's, not
-mine, not my girlfriend's, not the visitors who walk in front of the belén. The
-folder held ninety-three files — ninety-two photographs and one video.
-Twenty-one photographs are here, and the seventy-one that are not were left out
-for one of two reasons: a face was in the frame, or the frame belonged to
-another day. What remains is the other half of a Christmas — the table before
-anybody sat down, the tree, the plate, the present with a name written on it in
-gold marker, and a hundred painted figures who are not real and can be
-photographed from any angle at all.
+This piece began with a rule that the others do not have: no faces. Not the
+family's, not mine, not my girlfriend's, not the visitors who walk in front of
+the belén. The first draft of it had twenty-one frames, and every one of them was
+of a table, a tree, a plate, a present, a painted figure. Twelve more have since
+been let in — the balcony, the collage on the shelf, the smallest guest on her
+side table, the table mid-meal, the room four minutes before midnight, the
+visitors at the rope, the angel on her branch, the crowd at the basilica door,
+the high altar. The folder held ninety-three files, ninety-two photographs and
+one video; thirty-three photographs are here, and the fifty-nine that are not
+are still accounted for at the end. What the twelve add is the other half of the
+argument: a Christmas with the people taken out of it is careful work, and only
+half the story.
+
+## The balcony, 16:35
+
+The 23rd, the day before Nochebuena, from a balcony several floors up on a brick
+block: three frames in forty seconds, the camera pointed first one way along the
+street and then the other, and then turned upright for the last one. The sun is
+low enough to be coming up the street rather than down it, and the sky is all
+thin cirrus combed out in one direction.
+
+This is the city in December with nothing happening in it: brick blocks with
+glazed balconies and rolled-down blinds, television aerials, a street of trees
+that have kept their leaves the colour of rust, a red bus, a white van,
+taxis at the kerb, a pedestrian on the pavement small enough to be a coat with
+legs. The balcony's own wall is at the edge of each frame, brick and white
+paint, because a balcony is the one place a photographer cannot step back from.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0722-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0722-900.jpg 900w, /photography/christmas-faces-left-out/img-0722-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" fetchpriority="high"
+       alt="A view from a balcony over a street of apartment blocks in winter: the corner of the building the camera stands on at the left with white railings, a row of brick blocks with balconies, blinds and television aerials, a street lined with rust-leaved trees, a few cars, and a pale sky streaked with cirrus.">
+  <figcaption>23 December, 16:35. The street from the balcony: brick blocks, balconies, aerials, and the last of the afternoon light on the upper floors. 26mm, 1/3300 at ISO 50.</figcaption>
+</figure>
+
+<div class="photo-log">
+<figure>
+  <img src="/photography/christmas-faces-left-out/img-0723-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0723-900.jpg 900w, /photography/christmas-faces-left-out/img-0723-1600.jpg 1600w"
+       sizes="(max-width:700px) 100vw, 370px" width="1600" height="1200"
+       loading="lazy" alt="A street seen from a balcony: a block faced in blue tiles with glazed balconies at the left, brick apartment buildings on both sides, a street receding between autumn trees with a red bus on it, and a distant skyline of tower blocks under a blue sky.">
+  <figcaption>16:35. The same balcony turned the other way: blue tiles at the left, brick at the right, a street of autumn trees running away to the towers, and a red bus at the far end. 26mm, 1/1250 at ISO 50.</figcaption>
+</figure>
+<figure>
+  <img src="/photography/christmas-faces-left-out/img-0725-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0725-900.jpg 900w, /photography/christmas-faces-left-out/img-0725-1600.jpg 1600w"
+       sizes="(max-width:700px) 100vw, 370px" width="1200" height="1600"
+       loading="lazy" alt="A view along a street from a balcony, the camera held upright: the brick wall and white railing of the building at the left, a street with a red bus, a white van and taxis among rows of autumn trees, brick apartment blocks with balconies at the right, and a sky of streaked cirrus.">
+  <figcaption>16:35. The same minute, the camera turned upright: the balcony's own brick wall at the left, a red bus and a white van on the road below, and the street running straight away between the trees. 26mm, 1/2000 at ISO 50.</figcaption>
+</figure>
+</div>
 
 ## A café table, 16:42
 
-It starts in a café, at twenty to five, with the daylight already gone from the
-windows and the lamps doing all the work. Two wraps on a white plate, grilled
-on the outside and cut in half: lettuce, tomato, and something fried under the
-lettuce. Two goblets of smoothie, one the colour of coral and one the colour of
-strawberry milk, each with a paper straw — blue-and-white stripes in one,
-yellow-and-white in the other. A phone face-down on the table, a napkin with a
-fork and a sugar sachet on it, and a black quilted bag with a small gold
-triangle. A grey knitted sleeve comes in at the left edge: the only piece of a
-person in the frame, and the first sign of the rule.
+It starts on the 24th in a café, at twenty to five, with the daylight already
+gone from the windows and the lamps doing all the work. Two wraps on a white
+plate, grilled on the outside and cut in half: lettuce, tomato, and something
+fried under the lettuce. Two goblets of smoothie, one the colour of coral and
+one the colour of strawberry milk, each with a paper straw — blue-and-white
+stripes in one, yellow-and-white in the other. A phone face-down on the table, a
+napkin with a fork and a sugar sachet on it, and a black quilted bag with a
+small gold triangle. A grey knitted sleeve comes in at the left edge: the only
+piece of a person in the frame.
 
 It is a photograph of nobody, and it does most of what this piece can do, which
-is to tell you who was sitting there without showing you.
+is to tell you who was sitting there without showing you. The frames that were
+let in later do not make it less true. They make it a choice.
 
 <figure class="photo">
   <img src="/photography/christmas-faces-left-out/img-0732-900.jpg"
        srcset="/photography/christmas-faces-left-out/img-0732-900.jpg 900w, /photography/christmas-faces-left-out/img-0732-1600.jpg 1600w"
-       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" fetchpriority="high"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
        alt="A café table seen from above: a white plate holding two toasted wraps cut in half, filled with lettuce, tomato and something fried; two goblet glasses of smoothie, one coral-red with a blue-and-white striped straw and one pink with a yellow-and-white striped straw; a phone lying face-down; a white napkin with a fork and a sugar sachet; and a black quilted leather bag with a small gold triangular badge, with a grey knitted sleeve entering at the left edge.">
   <figcaption>24 December, 16:42. Two wraps, two smoothies, one phone face-down. The straw in the coral one is blue-and-white, the straw in the pink one is yellow-and-white, and nobody planned that. 26mm, 1/50 at ISO 200.</figcaption>
 </figure>
@@ -55,10 +101,13 @@ The flat has a laminate floor the colour of honey, white walls, a window with
 curtains in red and gold, a sofa in dark blue-grey, a television on a low white
 cabinet, and in the corner a fir that goes up almost to the ceiling with a red
 star on top. By nine o'clock the room would be holding a long table laid end to
-end, a tree, a sideboard, several remote controls and however many people —
-none of whom, by the rule, you are going to see.
+end, a tree, a sideboard, several remote controls and however many people.
 
-What you get instead is the room with the people taken out of it.
+This section is the room before they arrive: the table laid, the tree lit, the
+shelf dusted, the people in the doorway still only a pair of trousers and a pair
+of trainers. The people themselves come in the next four sections, and they
+come in the way people do at a party — sideways, from behind, with their backs
+turned, one at a time.
 
 <figure class="photo">
   <img src="/photography/christmas-faces-left-out/img-0745-900.jpg"
@@ -108,6 +157,25 @@ that. The right-hand side of the cabinet, where a framed photograph of two
 people stood, is not in this frame. It is one of the two crops in the piece, and
 the note at the end explains why.
 
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0749-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0749-900.jpg 900w, /photography/christmas-faces-left-out/img-0749-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
+       alt="A shelf above a television against a white wall: a printed collage of nine family photographs headed in pink script 'Para una Tía Especial', held between two red glitter reindeer ornaments; at the left a cream snowman plush with a knitted green hat, a patterned red scarf, red mittens and red shoes sits on the edge of the shelf with its legs hanging down, and at the right a dark wooden mantel clock.">
+  <figcaption>20:43. The shelf above the television: a collage printed for an aunt, nine photographs of a family at tables and on sofas, held up by two red glitter reindeer, with a snowman in a knitted scarf and red mittens sitting on the edge with his legs dangling. 92mm, 1/48 at ISO 80.</figcaption>
+</figure>
+
+A few steps along the same wall, and the first faces in the piece — small ones,
+printed at the size of a postcard. On the shelf above the television stands a
+collage made for an aunt: nine photographs of a family, a couple at the left, a
+baby with a present, children sitting on a table, a dinner, a sofa of five,
+with a pink script across the middle that reads Para una Tía Especial. Two red
+glitter reindeer hold it up like bookends, and at the far end a snowman in a
+knitted scarf and red mittens sits on the edge of the shelf with his legs
+dangling. It is the first photograph in the piece with faces in it, and the
+faces are printed on paper: a family, a few years of it, held up by two
+reindeer.
+
 ## The table, 21:21
 
 At twenty-one minutes past nine the table is still all packets: a bowl of
@@ -116,8 +184,7 @@ bottles of cloudy yellow juice with a label of leaves on them, a bottle of red
 wine, a glass at every place, and a phone lying on the cloth beside one of
 them. The plates are white with scalloped rims and they are still empty. At the
 left edge, a grey trainer and a dark trouser leg; at the top, a jacket hung on
-the back of a chair and a towel over the rail. Ten minutes later the food came
-out, and it did not come out of packets.
+the back of a chair and a towel over the rail.
 
 <figure class="photo">
   <img src="/photography/christmas-faces-left-out/img-0750-900.jpg"
@@ -127,6 +194,44 @@ out, and it did not come out of packets.
   <figcaption>21:21. The table from directly above, ten minutes before the food: white scalloped plates, Feliz Navidad napkins, a bowl of crisps, a plate of oranges, apples and green grapes, two bottles of cloudy yellow juice, a bottle of red wine, a glass at every place, a phone, and a candle burning down in its ring of holly. 14mm, 1/100 at ISO 320.</figcaption>
 </figure>
 
+At twenty-one thirty-eight the camera turned away from the table to the wall
+behind it, where a small wooden side table stands between a cream armchair and
+the sideboard's green cloth. On it, lifted up so that she could be looked at
+straight on rather than from above, stood the smallest guest at the party: a
+white bow in her curls, a burgundy dress with a skirt of polka-dot tulle, white
+tights, black patent shoes, and a smile she had clearly been keeping for the
+camera. Two frames a second apart. In the first she holds still; in the second
+the smile has taken over her whole face and she has turned a shoulder a little,
+the way people do when they have decided the photograph is a good idea after
+all.
+
+<div class="photo-log">
+<figure>
+  <img src="/photography/christmas-faces-left-out/img-0757-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0757-900.jpg 900w, /photography/christmas-faces-left-out/img-0757-1600.jpg 1600w"
+       sizes="(max-width:700px) 100vw, 370px" width="1200" height="1600"
+       loading="lazy" alt="A little girl with curly hair and a white bow stands on a small wooden side table against a white wall with two Santa stickers, wearing a burgundy dress with a polka-dot tulle overlay, white tights and black patent shoes; a cream armchair at the left, a green cloth printed with snowflakes and a bottle of cloudy juice at the right.">
+  <figcaption>21:38. On the side table: a white bow, a burgundy dress, white tights, black patent shoes, and two Santa stickers on the wall behind. 38mm, 1/96 at ISO 125.</figcaption>
+</figure>
+<figure>
+  <img src="/photography/christmas-faces-left-out/img-0758-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0758-900.jpg 900w, /photography/christmas-faces-left-out/img-0758-1600.jpg 1600w"
+       sizes="(max-width:700px) 100vw, 370px" width="1200" height="1600"
+       loading="lazy" alt="A little girl in a burgundy dress with a polka-dot tulle skirt and white tights stands on a small wooden side table against a white wall with two Santa stickers, smiling broadly and turning a little to the left, a cream armchair at the left and a green cloth printed with snowflakes at the right.">
+  <figcaption>21:38. One second later: the grin has arrived, and she has turned a shoulder towards the camera. 38mm, 1/96 at ISO 125.</figcaption>
+</figure>
+</div>
+
+## The table, 22:00
+
+By ten o'clock the food had come out, and it had not come out of packets. It came
+out as a plate: white rice, a chicken stew with carrots, peas, green olives and
+potatoes, and a slab of fried ripe plantain — a plate that could come from half
+of Latin America and from a good many Spanish kitchens too, on a green
+tablecloth with a Santa hat on every chair and a paper napkin that says Feliz
+Navidad. A small plastic figure in a blue hat with a yellow face and a red crest
+stood at the top of the plate for the whole of dinner like a referee.
+
 <figure class="photo">
   <img src="/photography/christmas-faces-left-out/img-0767-900.jpg"
        srcset="/photography/christmas-faces-left-out/img-0767-900.jpg 900w, /photography/christmas-faces-left-out/img-0767-1600.jpg 1600w"
@@ -135,12 +240,55 @@ out, and it did not come out of packets.
   <figcaption>22:00. The plate: white rice, a chicken stew with carrots, peas, green olives and potatoes, a slab of fried ripe plantain, a red Feliz Navidad napkin with a fork and a knife, a glass of water, and a small plastic figure in a blue hat standing at the top of the plate like a referee. 26mm, 1/50 at ISO 64.</figcaption>
 </figure>
 
-Rice, a chicken stew with carrots, peas, green olives and potatoes, and a slab of
-fried ripe plantain: a plate that could come from half of Latin America and from
-a good many Spanish kitchens too, served on a green tablecloth with a Santa hat
-on every chair and a paper napkin that says Feliz Navidad. The little figure in
-the blue hat at the top of the plate is a toy, plastic, with a yellow face and a
-red crest, and it stood there for the whole of dinner like a referee.
+Five seconds later the camera went up from the plate to the room, and the meal
+stopped being a still life. The same table, from a seat at it rather than from
+above: the stew in the foreground, the crisps and the fruit and the two bottles
+of cloudy juice down the middle, the little plastic figure keeping his place,
+and at the far end two people who were not sitting down — a man in a cream
+hoodie with a dark print across the back, doing something at the television, and
+a boy in a grey-and-white top leaning at the sideboard with his hands together,
+watching whatever was on the screen. Behind them the shelf again: the collage,
+the Santas, the reindeer. It is the first frame in the piece with the table and
+the people in the same picture, and the table wins on points.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0768-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0768-900.jpg 900w, /photography/christmas-faces-left-out/img-0768-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1200" height="1600" loading="lazy"
+       alt="A dinner table mid-meal seen from a seat at it: in the foreground a plate of chicken stew with plantain and rice, a bowl of crisps, a plate of oranges, apples and green grapes, two large bottles of cloudy yellow juice, a lit candle in a ring of holly, red napkins, glasses, and a small plastic toy figure; in the background a man in a cream hoodie stands with his back to the camera at the television, a boy in a grey-and-white top leans at the sideboard, and the shelf with the collage and a lit Christmas tree are behind them.">
+  <figcaption>22:00. From a seat at the table: the stew, the crisps, the fruit, the juice, and at the far end the man in the cream hoodie at the television and the boy in the grey-and-white top, with the shelf and its collage behind them. 26mm, 1/50 at ISO 100.</figcaption>
+</figure>
+
+On the television a grey car turned slowly against a dark background. The boy
+had turned his head towards it; the man in the hoodie had his back to us and his
+hands somewhere in the cabinet; the table had got to the stage of the meal where
+nobody is looking at the table either. An hour later, in the belén, every figure
+would be frozen mid-gesture, looking at something. This is the opposite: a room
+in which nobody is posed, and it holds together anyway.
+
+## The room, 23:56
+
+Four minutes before midnight the room had changed hands. The table is out of
+shot; what is in the frame is the other end of the room: the man in the
+blue-and-white striped sweater bent over the cabinet beside the tree, the
+smallest guest standing in front of him with a white toy in her hands, the
+television filling the right side with a screen of pink, the window behind them
+with its red and gold curtains and the garland along the top. Under the tree the
+presents have been brought out in bags and boxes. In the foreground a knee, an
+arm and a can of drink: whoever is holding the camera is sitting down, and the
+party has come down to the height of the floor.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0769-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0769-900.jpg 900w, /photography/christmas-faces-left-out/img-0769-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1200" height="1600" loading="lazy"
+       alt="A living room at midnight seen from the sofa: a man in a blue-and-white striped sweater bends over the cabinet beside a lit Christmas tree, a toddler in a burgundy dress stands holding a white toy, the television at the right shows a bright pink screen, the window has red and gold curtains and a tinsel garland, and wrapped presents and bags sit under the tree; in the foreground a seated person holds a can, and another person is at the left edge.">
+  <figcaption>23:56. Four minutes to midnight: the man in the striped sweater at the cabinet by the tree, the smallest guest holding a toy, the television throwing pink light, and the presents already stacked under the branches. 26mm, 1/57 at ISO 500.</figcaption>
+</figure>
+
+The 24th ends there, with the presents under the tree and the room lit by a
+screen. The next frame is seven minutes later, and it is the one the piece was
+always going to be about: a present with a name on it.
 
 ## The presents, 00:03
 
@@ -182,9 +330,10 @@ inside at twenty-four minutes past one, on Christmas Day, with the low winter
 sun coming in from the left and doing half the lighting for free. Behind the
 reed fence the real plaza carries on: the basilica's yellow stone, the wooden
 huts of the artisan market, the towers, the television aerials on the roofs
-beyond, and people in winter coats walking past. Where a visitor's face was
-legible, the frame is not here. Where they are only backs, or too far away to be
-anybody, the frame stayed.
+beyond, and people in winter coats walking past. Some of those people are in the
+frames that follow, at the edge of them, at the rope, looking at the same
+painted plaster I was looking at; the first draft kept them out, and it was
+wrong about what the afternoon was.
 
 ## The palace and the trades
 
@@ -245,6 +394,29 @@ In the left foreground a rope slung between two wooden posts marks the path.
        sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
        alt="Three life-size figures at work on sand: at the left a woman in a blue-grey dress, peach apron and orange headscarf holds a wicker basket of leafy greens; in the middle a man in a cream shawl and white turban stands behind a wooden table with a carved wooden measure and bowls of grain, with sacks at his feet; at the right a potter in a green plaid turban, brown leather jerkin and red shoes shapes a clay pot on a kick wheel; at the left edge a terracotta bowl of something red and a piglet are cut off by the frame.">
   <figcaption>13:25. Three trades in one frame: a woman with a basket of greens, a man with a sack of grain behind a table of wooden measures, and a potter shaping a pot on a kick wheel. 26mm, 1/280 at ISO 40.</figcaption>
+</figure>
+
+The shed at the corner is where the belén drops its guard. Four rough posts and
+a roof of planks, open on every side, and under it a table of three planks with
+a bench on either side and two men at their supper: a young one in a knitted cap
+and a mustard tunic, a brown cloak over one shoulder, a wooden spoon in one hand
+and a bowl in the other; an older one with a red beard, a green robe over red
+sleeves, lifting his spoon. Between them a round loaf, two small bowls, and a
+wooden spoon laid on the table like a knife. Behind them a woman in a red
+headscarf and a white apron stands with an iron pot in one hand and a plaid
+cloth over her arm, resting the other on the rail. And through the open sides of
+the shed, a few steps away, the visitors: a man in a navy puffer with his
+glasses on, a woman in a black coat and a lilac scarf, a girl holding a small
+brown dog in her arms, a boy in a black puffer, and on the grass behind them a
+white goose. The painted people are having supper; the real ones are watching
+them have it, and there is no wall on either side.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0775-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0775-900.jpg 900w, /photography/christmas-faces-left-out/img-0775-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
+       alt="A shed of rough timber posts with a plank roof, open on all sides, where two life-size painted figures sit at a plank table: a young man in a knitted cap and mustard tunic with a brown cloak over one shoulder holding a spoon and a bowl, and a bearded man in a green robe raising a spoon, with a round loaf between them; behind them a woman in a red headscarf and white apron holds an iron pot, and beyond the shed real visitors in winter coats stand at a rope fence, with a white goose on the grass and the yellow stone of the basilica behind.">
+  <figcaption>13:25. The meal in the shed: a loaf, two bowls, two wooden spoons, a woman with an iron pot and a plaid cloth over her arm — and behind them, at the rope, the visitors: a man in a navy jacket, a woman in a lilac scarf, a girl holding a small dog, a boy in a black puffer. 26mm, 1/480 at ISO 64.</figcaption>
 </figure>
 
 ## The market and the water
@@ -321,6 +493,32 @@ built in the middle of a working one.
   <figcaption>13:27. The mill wheel, and a man in a yellow tunic and blue cloak with one finger raised. Behind the reed fence, the roofs of Zaragoza. 40mm, 1/640 at ISO 64.</figcaption>
 </figure>
 
+## The angel and the shepherds
+
+The angel of the Annunciation stands on the branch of a bare tree at the edge of
+the sand, where the belén meets the plaza. It is life-size and then some: a
+young face with long fair hair, a white robe, a pale blue mantle, two great
+white wings spread behind, one hand lifted. The tree is real and leafless, and
+the angel stands in it the way a child stands in a fork of a tree, one foot on
+the trunk and the other on a branch, with the twigs crossing in front of her.
+
+Below, three shepherds have stopped for the night: two sitting on the sand at
+the left with their hands in their laps, one kneeling at the right in a green
+robe with red sleeves and his hands joined, and between them a fire of sticks
+ringed with stones, a small pot, a sack. Behind the wooden fence the plaza goes
+on being a plaza: market huts, scaffolding on a building at the left, a tower,
+people walking past in the sun. And at the right edge, along the fence in front
+of the basilica's wall, a man in sunglasses with a small child in a pink snowsuit
+on his shoulders is walking past, and the child is looking straight at the lens.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0781-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0781-900.jpg 900w, /photography/christmas-faces-left-out/img-0781-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
+       alt="A life-size painted angel in a white robe and pale blue mantle with large white wings stands on a branch of a bare tree, one hand raised, with the yellow stone wall of the basilica behind; below, on sand, three painted shepherds sit or kneel around a small campfire of sticks ringed with stones, and at the right, beyond a wooden fence, a man in sunglasses carries a small child in a pink snowsuit on his shoulders.">
+  <figcaption>13:27. The angel of the Annunciation on the branch of a bare tree, the shepherds around their fire of sticks, and at the right a man in sunglasses with a child in pink on his shoulders, walking along the fence. 26mm, 1/2500 at ISO 50.</figcaption>
+</figure>
+
 ## The Portal
 
 The Portal is the reason for all the rest. It sits at the back of the belén in a
@@ -380,6 +578,40 @@ doorway with people in it, small enough to be nobody.
   <figcaption>13:29. A woman kneeling on the grass with two baskets of pink heather, a wooden cart with spoked wheels behind her, and the base of the basilica at the right. 26mm, 1/1600 at ISO 50.</figcaption>
 </figure>
 
+## The basilica, 13:31
+
+After the belén, the basilica. Santa María del Pilar is the other thing on this
+plaza: brick outside, stucco inside, three naves of the same height under a crown
+of tiled domes, begun in 1681 and not finished until 1872, with the corner towers
+added as late as 1961. By tradition it keeps the column on which the Virgin
+appeared to St. James on the second of January in the year 40, and in the Santa
+Capilla stands the Virgen del Pilar herself: thirty-six centimetres of gilded
+wood, late Gothic, about 1435, attributed to Juan de la Huerta, on a column of
+jasper. Ventura Rodríguez designed the chapel around her between 1750 and 1765;
+Goya painted the vault of the coreto behind her and one of the domes. The high
+altar keeps the alabaster retablo of the Assumption that Damián Forment carved
+between 1515 and 1518 for the Gothic church that stood here before, and the
+city's guided route through the beléns starts at that retablo, to explain where
+the beléns come from.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0787-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0787-900.jpg 900w, /photography/christmas-faces-left-out/img-0787-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
+       alt="The yellow stone facade of the Basílica del Pilar in sunlight: a great arched portal with a carved pediment and a green door, a clock set in the tower at the right, tiled domes and lanterns above, and a crowd of visitors in winter coats across the plaza in the foreground.">
+  <figcaption>13:31. The basilica from the plaza: the portal with its green door, the clock at half past one, the domes, and the crowd that is always at this door on a sunny 25th. 26mm, 1/10000 at ISO 64.</figcaption>
+</figure>
+
+From the plaza it is a wall of yellow brick with a great arched door and a clock
+in the tower, and at half past one on Christmas Day the sun is on it full and the
+whole plaza is walking past. The frame is held level and a little upwards, so the
+domes are in it and the crowd is cut at the knees: a man in dark glasses at the
+left, two young men in puffers, one of them looking at his phone, a woman in a
+grey coat walking out of the frame, a vendor in a yellow vest beside a green
+cart at the door, a queue at the green door, a buggy, a woman in a black puffer
+with a handbag. Above them the portal: a carved pediment, the green door standing
+open, the clock reading half past one.
+
 ## Indoors: two dioramas, a Virgin and a head
 
 Then inside, where the beléns get small. In a display against a wall of marble
@@ -431,23 +663,6 @@ the sand with a boy beside him. An ox lies at the left in the straw, a grey
 donkey's head comes over the manger, and a small wicker basket sits on the sand
 at Mary's feet.
 
-After the beléns, the basilica. Santa María del Pilar is the other thing on this
-plaza: brick outside, stucco inside, three naves of the same height under a crown
-of tiled domes, begun in 1681 and not finished until 1872, with the corner towers
-added as late as 1961. By tradition it keeps the column on which the Virgin
-appeared to St. James on the second of January in the year 40, and in the Santa
-Capilla stands the Virgen del Pilar herself: thirty-six centimetres of gilded
-wood, late Gothic, about 1435, attributed to Juan de la Huerta, on a column of
-jasper. Ventura Rodríguez designed the chapel around her between 1750 and 1765;
-Goya painted the vault of the coreto behind her and one of the domes. The high
-altar keeps the alabaster retablo of the Assumption that Damián Forment carved
-between 1515 and 1518 for the Gothic church that stood here before, and the
-city's guided route through the beléns starts at that retablo, to explain where
-the beléns come from.
-
-Two frames from inside, and neither is the high altar: that one had people in it,
-facing the camera.
-
 <div class="photo-log">
 <figure>
   <img src="/photography/christmas-faces-left-out/img-0790-900.jpg"
@@ -465,14 +680,14 @@ facing the camera.
 </figure>
 </div>
 
-The first is a Virgen del Pilar in a side niche: a small crowned figure, hands
+The next case holds a Virgen del Pilar in a side niche: a small crowned figure, hands
 joined, a blue mantle embroidered with gold flowers over a cream robe, a crescent
 moon at her feet with a jewelled band, and behind her a sunburst of flat wooden
 rays painted gold on a blue disc, with faint lettering in the gaps. The wall
 around her is old plaster painted gold in strips and flaking; a small dark
 painting in a heavy gilt frame hangs at the left, a blue door at the right.
 
-The second is a reliquary: a baroque case of gilded wood with a glass front,
+Beside her stands a reliquary: a baroque case of gilded wood with a glass front,
 scrolls and shells and a cherub's face in the crest, and inside, behind the
 reflections of the church's lights, the head of a bearded man with his eyes
 closed, grey-green hair and beard, a halo disc behind him. On top of the case
@@ -482,31 +697,75 @@ a little grim — but because after an hour of painted plaster in the sun it is
 real gilt and real glass, and the light in it is doing something the belén
 cannot.
 
+## The high altar, 13:40
+
+The last frame of the day is the one the basilica keeps for the end. The high
+altar: a great white group of alabaster on a cloud, the Virgin taken up among
+cherubs, a cross at her feet, and behind her a burst of gilded rays like a fan of
+knives; pink marble columns on either side; and in the niches to left and right,
+under gilded canopies with fringes and stars, other white groups — at the left a
+knot of figures, one of them holding an open book. In the right-hand niche, small
+and crowned and wearing a jewelled mantle, is the Virgen del Pilar herself, on a
+silver altar between two banks of white flowers, with a dark green vault behind
+her dotted with gold stars. Above, the dome: gilded stucco, gilded frames,
+cherubs leaning out of the corners. Below, a rail of silver balusters. And at the
+rail, the people: a man in a dark coat with his back to us, a woman in a navy
+quilted jacket looking straight at the camera, a girl in a fur-trimmed coat
+holding her phone up towards the left-hand niche, a woman with her head bowed.
+Two flags hang from the pier at the right, Spain and Aragón.
+
+<figure class="photo">
+  <img src="/photography/christmas-faces-left-out/img-0792-900.jpg"
+       srcset="/photography/christmas-faces-left-out/img-0792-900.jpg 900w, /photography/christmas-faces-left-out/img-0792-1600.jpg 1600w"
+       sizes="(max-width:820px) 100vw, 720px" width="1600" height="1200" loading="lazy"
+       alt="The high altar of the basilica: a great white alabaster group of the Assumption on a cloud among cherubs with gilded rays behind it, flanked by pink marble columns and two gilded canopies; in the right niche the small crowned Virgen del Pilar on a silver altar between white flowers, in the left niche a group of white figures, one holding an open book; above, a dome with gilded stucco reliefs, below, a silver rail with visitors standing at it.">
+  <figcaption>13:40. The high altar: Forment's alabaster Assumption on its cloud, gilded rays behind, and at the right the Virgen del Pilar in her niche between two banks of white flowers. At the rail, people with phones. 26mm, 1/50 at ISO 320.</figcaption>
+</figure>
+
+It is a strange thing to come to the end of an afternoon of painted plaster and
+realise that the plaster was the rehearsal. The belén's hundred figures are made
+to be looked at from a path, at a distance, through a rope fence; the alabaster
+is made to be looked at from a rail, close, by people who have walked in out of
+the sun. A man has his back to us. A girl is photographing the left-hand niche
+with her phone. A woman in a navy jacket is looking straight at the camera, and
+after an hour of painted eyes it takes a moment to understand that she is the
+one who can blink.
+
 ## On the editing
 
 Ninety-three files came out of the folder: ninety-one HEIC photographs, one JPEG
-from somebody else's phone, and one video. Twenty-one frames are here. Seventy-one
-photographs are not, and it is worth being exact about why.
+from somebody else's phone, and one video. Thirty-three frames are here.
+Fifty-nine photographs are not, and it is worth being exact about why.
 
-Sixty-three of them have a face in them. Some are obvious: the posed photographs
-in front of the tree and against the wall with the Santa stickers, the selfies,
-the child on the sofa, a woman at a table with a glass of red wine, a chocolate
-bouquet with a photograph on the card, three people standing in front of the
-tree. Some are less obvious until you look: a photo collage on the shelf above
-the television, a small framed photograph on the cabinet, a boy in profile at the
-end of the table, a woman with sunglasses at the edge of a plaza frame, the
-visitors standing in front of the belén. All of them were left out, and none of
-them were blurred or painted over.
+Thirty of them are from the 24th and the 25th and have a face in them. Some are
+obvious: the posed photographs by the tree — a boy in a green-and-white top, then
+a woman beside him, somebody photographing them from the sofa; the two of us at
+the café table with the smoothies, and again on the sofa later, close enough to
+count eyelashes; the smallest guest on the side table with the boy in the cream
+hoodie standing next to her; the table from above with people sitting at it; the
+room at 23:56 a second time, with someone on the sofa; a person lying on the sofa
+with a phone; two people at the television under the shelf with the collage on
+it. Some are less obvious until you look: a woman sipping through a striped
+straw, seen from the side; a queue of visitors on the steps above the stream; the
+three kings on the grass with people walking between them and the camera; the
+market stalls with visitors at them; and three people in front of the tree, the
+one frame that came from somebody else's phone.
 
-Eight more belong to another day or another story: five views from a balcony on
-the 23rd, and three frames of takeaway boxes on a table on the afternoon of the
-25th. They are fine photographs. They are not this piece.
+Twenty-nine more belong to other days: sixteen from the 13th, the two of us at a
+café and again under the lights on the plaza at night, and a chocolate bouquet
+on a table; one from the 20th, the same bouquet photographed properly; two from
+the 22nd, a woman at a table with a glass of red wine; two more balcony views
+from the 23rd; five from the night of the 23rd, the two of us against an orange
+wall; and three of takeaway boxes on a table on the afternoon of the 25th. They
+are fine photographs. They are not this piece.
 
 Two frames are cropped, and only two. The present at three minutes past midnight
 had a face in profile at the right edge, and the right-hand quarter went. The
 tree had a small framed photograph on the cabinet beside it, and the right-hand
-quarter went with it. Nothing was retouched; a crop is at least honest about
-what it is doing.
+quarter went with it. Both cuts were made for the first draft, when the rule was
+still no faces, and both stay: neither picture was ever about the people at the
+edges of it. Nothing was retouched; a crop is at least honest about what it is
+doing.
 
 The rest is the usual: HEIC to JPEG, 1600 and 900 pixels on the long edge,
 quality 80, progressive; Display P3 converted to sRGB so that the tungsten, the
@@ -514,21 +773,19 @@ LED and the sodium in the house stay three different colours instead of one
 orange; metadata stripped, including the coordinates that every one of these
 frames carried.
 
-The house frames were shot on the wide lens — 14mm for the table and the room,
-26 and 27 for the café, the tree and the plate — at f/1.6 to f/2.2, between 1/50
-and 1/100, at ISO 64 to 400. The belén frames are at 26mm except the man at the wheel at 40
-and the Portal at 43, between 1/25 and 1/3400, at ISO 40 to 800: the sun on
-Christmas Day was doing the lighting, and the painted plaster took it well. The
-last two are indoors, at 1/25 and ISO 800, hand-held, which is where the
-stabiliser earns its keep.
+The three on the balcony are at 26mm, between 1/1250 and 1/3300, at ISO 50, in
+the last of the afternoon light. The house frames were shot on the wide lens —
+14mm for the table and the room, 26 and 27 for the café, the tree and the plate,
+38 for the two of the smallest guest on the side table, 92 for the collage on the
+shelf — at f/1.6 to f/2.2, between 1/48 and 1/100, at ISO 64 to 500. The belén
+frames are at 26mm except the man at the wheel at 40 and the Portal at 43,
+between 1/200 and 1/10000, at ISO 40 to 64: the sun on Christmas Day was doing
+the lighting, and the painted plaster took it well. The last three are indoors,
+at 1/25 to 1/50 and ISO 320 to 800, hand-held, which is where the stabiliser
+earns its keep.
 
-One more thing belongs here. The angel of the Annunciation was in the belén,
-standing on a branch of a bare tree with one hand raised, and below it three
-shepherds sat or knelt around a small fire of sticks; the frame I took of them
-has a woman with a child on her shoulders standing at the right edge, in a pink
-jacket and sunglasses, and so it is not here. Neither are the three kings on the
-grass, the market stalls with their visitors, the crowd at the basilica door, or
-the high altar with its alabaster and its gold. You will have to take the belén's
-word for those, or go yourself: it stands in front of the basilica until the first
-week of January, and the city's programme gives its hours as eleven to two and
-four to nine.
+What is not here, then, is listed above: thirty frames with a face in them and
+twenty-nine from other days. The belén stands in front of
+the basilica until the first week of January; the city's programme gives its
+hours as eleven to two and four to nine. Go yourself, and take the people with
+you: it turns out the afternoon needs them.
